@@ -1,0 +1,10 @@
+# Anything we don't want sent to the Docker daemon as build context
+.git
+.gitignore
+**/build
+**/*.o
+**/*.obj
+**/.DS_Store
+**/.vscode
+**/.idea
+README.md
